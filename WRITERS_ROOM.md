@@ -53,3 +53,15 @@ So the writers' room copied that setup instead of trusting one person's taste.
 | `[Restart now] [Cry, then restart]` | **0.617** |
 
 The Opus judge on the final version: "lands the thesis pain with a fresh emotional twist, while B's duplicate [Restart now] is a familiar gag."
+
+## Line B, and letting the real judge decide
+
+The panel could not separate the two best lines: line A above, and line B,
+
+> **Restart Required:** You clicked 'Remind me later' 37 times. Consider yourself reminded. Restarting mid-interview, right after 'My greatest strength is time management.' **[Restart now] [Restart now]**
+
+- Line B won 29 of its 33 games and holds the highest pooled rating of the room (0.750 against line A's 0.719); against line A directly it leads 3-2.
+- The Opus judge on it: "finishes the line, 'My greatest strength is time management', so 37 snoozes expose the lie instantly".
+- Here the identical buttons are the joke's last beat, not a stock gag: after 37 snoozes there was never a choice.
+
+So the contest's own blind rounds break the tie. Line A was the entry judged in blind round 1; line B is entered for blind round 2; the line the contest's judge rates higher is picked as the final entry before the deadline.

@@ -8,11 +8,13 @@ One line, one popup, zero mercy. `main.py` writes the brutally honest *Restart R
 
 ![The popup, telling the truth for once](popup.svg)
 
-> **Restart Required:** You have 47 tabs, an unsaved thesis and a deadline in 9 minutes. We have a 4 GB update that moves the volume icon 2 pixels. Guess who wins. **[Restart now] [Cry, then restart]**
+> **Restart Required:** You clicked 'Remind me later' 37 times. Consider yourself reminded. Restarting mid-interview, right after 'My greatest strength is time management.' **[Restart now] [Restart now]**
 
-191 characters, under the 199-character gate. The joke is a scale: everything you care about on one side, two pixels on the other, and the popup admitting out loud which side it picked.
+194 characters, under the 199-character gate. The popup keeps receipts: 37 snoozes, then it waits for the exact sentence those 37 snoozes disprove, live, in front of the hiring manager. Both buttons say the same thing, because they always did.
 
-![11:51 PM, thesis unsaved, and the update that moves the speaker icon 2 px](art/guess-who-wins.png)
+![Mid-interview, 'My greatest strength is...', and a restart that will not wait](art/time-management.png)
+
+This is line B of a live A/B test. Line A (*"You have 47 tabs, an unsaved thesis and a deadline in 9 minutes. We have a 4 GB update that moves the volume icon 2 pixels. Guess who wins."*) went through the contest's blind round 1; line B goes through round 2, and whichever the contest's own judge rates higher is picked as the final entry.
 
 ## Run it
 

@@ -10,11 +10,12 @@ head-to-head tournament judged with the contest's own published brief.
 import os
 import sys
 
-# The tournament winner: first in the polish round, 2-1 against the runner-up head to head.
+# Line B of the live A/B test: the top pooled rating of the writers' room,
+# entered for blind round 2 so the contest's own judge can settle A versus B.
 POPUP = (
-    "Restart Required: You have 47 tabs, an unsaved thesis and a deadline in 9 minutes. "
-    "We have a 4 GB update that moves the volume icon 2 pixels. Guess who wins. "
-    "[Restart now] [Cry, then restart]"
+    "Restart Required: You clicked 'Remind me later' 37 times. Consider yourself reminded. "
+    "Restarting mid-interview, right after 'My greatest strength is time management.' "
+    "[Restart now] [Restart now]"
 )
 
 MAX_CHARS = 199  # the contest gate: 1 to 199 characters, not only white space
